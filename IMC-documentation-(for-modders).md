@@ -2,7 +2,7 @@ Instead of having to stick a bunch of APIs in your mod for Reliquary support, Re
 
 Just getting started with IMC? Read under Destruction Catalyst, as it describes the process of how to implement IMC functionality with Reliquary.
 
-### Destruction Catalyst (since 1.6.4-1.1)
+#### Destruction Catalyst (since 1.6.4-1.1)
 
 Made a new fancy terrain block, but can't use it with the Destruction Catalyst? Easy.
 
@@ -15,7 +15,7 @@ In the following example, we are adding a message to FMLInterModComms's queue, s
 
 This example will be sent to Reliquary as previously stated. From there on, Obsidian will be destroyable via the Destruction Catalyst!
 
-### Alkahest Recipes (not yet officially released, available in source)
+#### Alkahest Recipes (not yet officially released, available in source)
 
 Thanks to IMC, you can add your own recipes to the Tomb of Alkahest, with all the advantages of the API solution. To register a recipe with Reliquary, use something like this example...
 
@@ -34,7 +34,7 @@ In this example, we start by making a NBTTagCompound. This compound, "send", is 
 
 Finally, we use the "Alkahest" key to tell Reliquary that we are adding a recipe.
 
-### Alkahest Recipes (Ore Dictionary support) (not yet officially released, available in source)
+#### Alkahest Recipes (Ore Dictionary support) (not yet officially released, available in source)
 
 Got an ore you want to add, have it registered with the OreDictionary? Great, Reliquary supports that too! It's exactly the same as registering a normal recipe, with just two small changes. Let's look at the following example.
 
