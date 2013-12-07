@@ -1,1 +1,1 @@
-Welcome to the Reliquary wiki!
+Modder? Check out the [IMC documentation](http://goo.gl/GqX8nJ) for adding Reliquary support to your mod.
