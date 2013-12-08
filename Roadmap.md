@@ -4,5 +4,15 @@
 - Make the Tomb of Alkahestry have a small tutorial on right click.
 - Is the Alkahest really needed? I mean really, Redstone isn't by any means a rarity. (DONE)
 - I might add the Reaper Blade, which has a chance of dropping a monster (or player) head.
+- Hero's Medallion. A simple way to store XP in an item, but pretty limited to prevent abuse.
 - Look into x3n0's ideas before he left.
  
+Hunters Handgun
+- Use damage counters.
+- Have a bullet GUI above the health bar?
+- Use something other than Iron.
+- Slugs - Really powerful, but no magazines for them?
+
+Gunsmith's Crucible
+- Lapis + Iron = Alchemical Gunmetal? 
+- Used for Hunter's Handgun creation as well as Shells.
