@@ -12,6 +12,7 @@ Hunters Handgun
 - Have a bullet GUI above the health bar?
 - Use something other than Iron.
 - Slugs - Really powerful, but no magazines for them?
+- Rename Exorism Shot to Silver Bullet?
 
 Gunsmith's Crucible
 - Lapis + Iron = Alchemical Gunmetal? 
