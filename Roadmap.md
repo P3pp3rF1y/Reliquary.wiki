@@ -1,5 +1,3 @@
-# Roadmap (it's fairly large)
-
 **Miscellaneous Additions:**
 * Achievements
   * Could go anywhere with this, we’ll have to decide what is interesting enough to be an achievement. This is   open to discussion. Feel free to suggest stuff.
