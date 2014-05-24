@@ -32,10 +32,10 @@
     * Can map ingredients in server config to one or more potion effects
     * Can mix two “finalized” essences together to create stacked potion effects
   * Reagent costs:
-    * Duration increased by redstone, like vanilla.
+    * Duration increased by glowstone, like vanilla.
     * Each additional level of duration cost formula:
-    * duration * (8/3 - (1/3 * (redstoneLevel - 1))) (max: 62.2 minutes)
-    * Potency increased by glowstone, like vanilla.
+    * duration * (8/3 - (1/3 * (glowstoneLevel - 1))) (max: 62.2 minutes)
+    * Potency increased by redstone, like vanilla.
     * For n levels of an upgrade, costs 2^n of a reagent.
     * Level +1: 1, Level +2: 2 (3 Total), Level +3: 4 (7 Total), Level +4 (max): 8 (15 Total)
   * Footnote:
