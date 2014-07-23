@@ -74,9 +74,6 @@
       * Feather (Forceful) - Enemies will be knocked back substantially farther. Further upgrades stack exponentially and send the enemy flying.
       * Sugar (Reverse) - Shells cause the enemy struck to attack nearby mobs, if there are any. Shells heal instead of harming and any negative status effects are reversed. May inflict strength at a very low probability.
 Negative Status Ailment Potion Essence - applies all of the potion essences negative effects to the shell.
-* Interdiction Torch
-  * Usage
-    * Forces nearby mobs away from the center of its area of effect, preventing them from passing through the field.
 * Pedestal
   * Usage
     * (By request) Displaying items in a fancy, stylish way.
