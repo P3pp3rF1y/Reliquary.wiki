@@ -1,1 +1,1 @@
-Modder? Check out the [IMC documentation](http://goo.gl/GqX8nJ) for adding Reliquary support to your mod.
+This is the wiki for Reliquary mod
