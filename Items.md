@@ -5,7 +5,10 @@ Angelic Feather
 Attraction Potion  
 
 **Chargeable / Toggleable items**
+Item | Charged with | Modes
+--- | --- | --- 
+Destruction Catalyst|Gunpowder   |multiple 
+line
 
-Destruction Catalyst
 
 Emperor Chalice
