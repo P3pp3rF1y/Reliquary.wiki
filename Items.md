@@ -9,6 +9,6 @@ Attraction Potion
 **Charged with:** gunpowder  
 **Modes:** On (Drains gunpowder from players inventory)/Off
 
-Destruction Catalyst causes a small explosion on right click that doesn't affect the player and only destroys mundane blocks (the list of which can be modified in config). 
+Destruction Catalyst causes a small explosion on right click that doesn't affect the player and only destroys mundane blocks (the list of which can be modified in config), leaving all ores and any other more valuable blocks around. 
 
 Emperor Chalice
