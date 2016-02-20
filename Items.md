@@ -5,7 +5,7 @@ Angelic Feather
 Attraction Potion  
 
 ## Chargeable / Toggleable items  
-### Destruction Catalyst  
+![](https://github.com/P3pp3rF1y/Reliquary/wiki/img/destruction_catalyst.png)### Destruction Catalyst  
 **Charged with:** gunpowder  
 **Modes:** On/Off
 
