@@ -20,7 +20,9 @@ Emperor's Chalice is both infinite water bucket and empty bucket based on what m
 **Charged with:** ender pearls  
 **Modes:** On (Drains ender pearls from players inventory) / Off  
 **Shift-Left click modes:** Ender pearl (regular distance) / Ender eye (long distance) / Wraith node (teleport to)  
-Ender
+Ender  
+MISSING  
+MISSING
 ### Coin of Fortune
 **Modes:** On (magnet on) / Off (magnet off)  
 Coin of Fortune when turned on teleports items and experience within range to player. If right click is held with the coin in hand the range in which items and experience are teleported is higher
