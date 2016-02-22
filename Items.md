@@ -6,6 +6,8 @@ Death protection vial - shatters when the player would die, restores a bit of he
 Angelic Feather protects against falling damage. On a fall that would hurt the player it instead drains players hunger.
 ### Aphrodite's Serum
 When thrown at animals it makes them love each other.
+### Fertile Potion
+Causes plants to grow where it lands.
 ## Chargeable / Toggleable items  
 ### Destruction Catalyst ![](https://github.com/P3pp3rF1y/Reliquary/wiki/img/destruction_catalyst.png)
 **Charged with:** gunpowder  
@@ -19,3 +21,6 @@ Emperor's Chalice is both infinite water bucket and empty bucket based on what m
 **Modes:** On (Drains ender pearls from players inventory) / Off  
 **Shift-Left click modes:** Ender pearl (regular distance) / Ender eye (long distance) / Wraith node (teleport to)  
 Ender
+### Coin of Fortune
+**Modes:** On (magnet on) / Off (magnet off)  
+Coin of Fortune when on teleports items and experience within range to player. If right click is held with the coin in hand the range in which items and experience are teleported is higher
