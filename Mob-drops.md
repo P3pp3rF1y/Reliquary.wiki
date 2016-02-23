@@ -3,3 +3,5 @@ Almost all Reliquary crafting recipes use special Reliquary mob drops. Here is a
 Zombie heart
 
 Pearls
+
+Infernal Claws
