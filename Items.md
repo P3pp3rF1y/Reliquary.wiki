@@ -8,6 +8,14 @@ Angelic Feather protects against falling damage. On a fall that would hurt the p
 When thrown at animals it makes them love each other.
 ### Fertile Potion
 Causes plants to grow where it lands.
+### Glowing Bread
+The best food in the game. Fills hunger and saturation fully.
+### Glowing Water
+Splash damage potion that's very powerful against undead, but doesn't hurt other mobs. 
+### Nian Zhus
+Nian Zhus cause respective mobs to ignore the player completely even if hit by them. They exist for 4 mobs - creepers, zombies, skeletons, wither skeletons.
+### Holy Hand Grenade
+Powerful thrown explosive that can kill most of the mobs in one hit.
 ## Chargeable / Toggleable items  
 ### Destruction Catalyst ![](https://github.com/P3pp3rF1y/Reliquary/wiki/img/destruction_catalyst.png)
 **Charged with:** gunpowder  
@@ -20,9 +28,21 @@ Emperor's Chalice is both infinite water bucket and empty bucket based on what m
 **Charged with:** ender pearls  
 **Modes:** On (Drains ender pearls from players inventory) / Off  
 **Shift-Left click modes:** Ender pearl (regular distance) / Ender eye (long distance) / Wraith node (teleport to)  
-Ender  
-MISSING  
-MISSING
+Ender Staff is a teleportation tool. In ender pearl mode it allows throwing ender pearls in the similar way that you would do with just ender pearls in hand. In ender eye mode the ender pearls thrown would go further and faster. In both modes when the ender pearl hits it teleports player in much safer way than vanilla ender pearl. In wraith node mode ender staff teleports player to the wraith node that it is set to (by right clicking with the ender staff on the wraith node).
 ### Coin of Fortune
 **Modes:** On (magnet on) / Off (magnet off)  
 Coin of Fortune when turned on teleports items and experience within range to player. If right click is held with the coin in hand the range in which items and experience are teleported is higher
+### Glacial Staff
+**Charged with:** snowballs  
+**Modes:** On (Drains snowballs and freezes water/lava) / Off  
+Glacial Staff is a ranged weapon that shoots snowballs out of its charge. When turned on it drains these from player's inventory and it also freezes lava (into obsidian) and water (into packed ice) within player's reach so it allows walking on lava and water. These frozen blocks will quickly melt back once outside of the range.
+### Harvest Rod
+**Charged with:** bonemeal  
+**Modes:** On (Drains bonemeal) / Off  
+Harvest rod helps with harvesting crops. It applies bonemeal to a crop on right click with a chance to cause more growth ticks. And on left click it breaks all crops within its range.
+### Hero's Medallion
+**Charged with:** experience  
+**Modes:** On (drains experience) / Off  
+Hero's Medallion stores experience. When turned on it drains it from player. When turned off player can take one level out of it per right click.
+
+
