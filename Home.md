@@ -20,3 +20,5 @@ There is a load of items in this mod currently divided into two pages.
 **Potions**  
 [Potion system](potion system) page explains how to work with mortar, cauldron, ingredients, their passive effects, etc.
 
+**Mod Compatibility**  
+There is a bit of information about mods Reliquary is compatible with on [Mod Compatibility](Mod Compatibility) page.
