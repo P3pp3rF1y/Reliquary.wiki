@@ -9,4 +9,31 @@ The tome is charged either by turning it on (shift right click) in which case it
 Once charged the tome can be used to craft (duplicate) items. For this you need a piece of what you want duplicated and a relevant charge in the tome which will be used when you duplicate the item. What can be duplicated and its charge is also configurable. Below are the defaults.
 
 
-**Configuration**
+**Default duplication config**  
+Item|# it gains|Redstone cost
+---|---|---
+Dirt|32|4
+Cobblestone|32|4
+Sand|32|4
+Gravel|16|4
+Sandstone|8|4
+Clay|2|4
+Netherrack|8|4
+Charcoal|4|4
+Lapis lazuli|1|4
+Obsidian|4|8
+Soul sand|8|8
+Nether brick|4|8
+End stone|16|8
+Coal|4|8
+Gunpowder|2|8
+Flint|8|8
+Gold ingot|1|32
+Iron ingot|1|32
+Emerald|1|32
+Tin ingot|1|32
+Silver ingot|1|32
+Copper ingot|1|32
+Steel ingot|1|32
+Diamond|1|64
+Nether star|1|256
