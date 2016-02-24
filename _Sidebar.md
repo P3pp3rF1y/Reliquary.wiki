@@ -1,2 +1,3 @@
-[Home](Home)
-[Blocks](Blocks)
+**[Home](Home)**  
+**[Blocks](Blocks)**  
+**[Other Items](Other Items)**
