@@ -6,4 +6,5 @@
 **[Tome of Alkahestry](Tome of Alkahestry)**  
 **[Handgun](Handgun)**  
 **[Potion System](Potion System)**  
+**[Mod Compatibility](Mod Compatibility)**  
 
