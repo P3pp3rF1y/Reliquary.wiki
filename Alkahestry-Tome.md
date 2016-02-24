@@ -11,7 +11,7 @@ Once charged the tome can be used to craft (duplicate) items. For this you need 
 
 **Default duplication config**  
 Item|# it gains|Redstone cost
-----|----------|-------------
+--- | --- | ---
 Dirt|32|4
 Cobblestone|32|4
 Sand|32|4
