@@ -12,7 +12,7 @@ There is a load of items in this mod currently divided into two pages.
 [Mob drops / ingredients](Mob drops and crafting ingredients) page explains where to get the different mob drops.  
 
 **Tome of Alkahestry**  
-[Tome of Alkahestry](Tome of Alkahestry) page has information on chargine the tome, duplicating items and the default duplication recipes.    
+[Tome of Alkahestry](Tome of Alkahestry) page has information on charging the tome, duplicating items and the default duplication recipes.    
 
 **Handgun**  
 [Handgun](Handgun) explains what the different kinds of shots you can load your gun with do.
