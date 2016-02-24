@@ -6,7 +6,7 @@ This is the wiki for Reliquary mod. You can find fairly detailed information in 
 **Items**  
 There is a load of items in this mod currently divided into two pages.  
 [Chargeable and Toggleable items](Chargeable and Toggleable items) page has information on Sojourner's Staff, Lantern of Paranoia, Ender Staff, Coin of Fortune and other very useful and little more involved items.  
-[Other items](Other items] page has information on items like Witherless rose, Shears of Winter, Nian Zhus, Twilight Cloak and more.  
+[Other items](Other items) page has information on items like Witherless rose, Shears of Winter, Nian Zhus, Twilight Cloak and more.  
 
 **Mob drops and ingredients**  
 [Mob drops / ingredients](Mob drops and crafting ingredients) page explains where to get the different mob drops.  
