@@ -1,5 +1,3 @@
-
-## Chargeable / Toggleable items  
 ### Destruction Catalyst ![](https://github.com/P3pp3rF1y/Reliquary/wiki/img/destruction_catalyst.png)
 **Charged with:** gunpowder  
 **Modes:** On (drains gunpowder from players inventory)/Off  
