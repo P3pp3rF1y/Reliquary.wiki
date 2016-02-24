@@ -1,5 +1,5 @@
-### [Home](Home)
-#### [Blocks](Blocks)
+## [Home](Home)
+### [Blocks](Blocks)
 **[Chargeable and Toggleable items](Chargeable and Toggleable items)**  
 **[Other Items](Other Items)**  
 **[Mob drops and crafting ingredients](Mob drops and crafting ingredients)**  
