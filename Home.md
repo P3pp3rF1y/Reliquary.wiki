@@ -15,7 +15,7 @@ There is a load of items in this mod currently divided into two pages.
 [Tome of Alkahestry](Tome of Alkahestry) page has information on charging the tome, duplicating items and the default duplication recipes.    
 
 **Handgun**  
-[Handgun](Handgun) explains what the different kinds of shots you can load your gun with do.
+[Handgun](Handgun) page explains what the different kinds of shots you can load your gun with do.
 
 **Potions**  
 [Potion system](potion system) page explains how to work with mortar, cauldron, ingredients, their passive effects, etc.
