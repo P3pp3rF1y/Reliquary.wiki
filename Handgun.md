@@ -1,4 +1,4 @@
-Reliquary's handgun can be loaded with a collection with many different magazines. All of the magazines are crafted with empty magazine and respective type of the shot.
+Reliquary's handgun can be loaded with a variety of different magazines. All of the magazines are crafted with empty magazine and respective type of the shot.
 
 #### Shots
 **Exorcism** - Exorcism shots deal extra damage to undead mobs.  
