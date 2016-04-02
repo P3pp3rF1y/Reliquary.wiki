@@ -19,8 +19,9 @@ Coin of Fortune when turned on teleports items and experience within range to pl
 Glacial Staff is a ranged weapon that shoots snowballs out of its charge. When turned on it drains these from player's inventory and it also freezes lava (into obsidian) and water (into packed ice) within player's reach so it allows walking on lava and water. These frozen blocks will quickly melt back once outside of the range.
 ### Harvest Rod
 **Charged with:** bonemeal  
-**Modes:** On (drains bonemeal) / Off  
-Harvest rod helps with harvesting crops. It applies bonemeal to a crop on right click with a chance to cause more growth ticks. And on left click it breaks all crops within its range.
+**Modes:** On (drains bonemeal / plantables) / Off  
+**Shift-Left click modes:** Bone meal / Seeds or Plantables (only if the rod was charged with any) / Hoe
+Harvest rod is a farmers helper tool. It can hoe the land, keep seeds/plantables in its inventory and plant these and keep bonemeal in its inventory and bonemeal with it. All of these can either be done on a block player is pointing at by simple right click or in an area of effect by holding right click. It also breaks all crops in its range when player breaks one so it helps with speeding up harvesting as well.
 ### Hero's Medallion
 **Charged with:** experience  
 **Modes:** On (drains experience) / Off  
