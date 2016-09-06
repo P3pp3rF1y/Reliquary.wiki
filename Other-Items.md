@@ -32,8 +32,6 @@ When held it puts out fires around the player, it can also reflect ghast firebal
 Shoots slime balls at enemies.
 ### Shears of Winter
 On left click they act as regular shears, however on holding right click they are area of effect shears when used on sheep and area of effect breaking tool with plants and leaves. 
-### Twilight CLoak
-Makes mobs ignore player during night even if they are hit by the player.
 ### Witch Hat
 Mostly used as a crafting recipe, but you can also wear it.
 ### Witherless Rose
