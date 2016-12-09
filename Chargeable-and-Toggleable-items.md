@@ -57,7 +57,7 @@ Rending Gale in flight mode allows player to fly by pointing and right clicking.
 **Charged with:** torches  
 **Modes:** On (drains torches) / Off  
 Sojourner's Staff holds many torches that you can place by right clicking with it. It can also place torchers at distance for a higher torch cost.
-### Twilight CLoak
+### Twilight Cloak
 **Modes:** On (mobs ignore player) / Off  
 Makes mobs ignore player during night even if they are hit by the player.
 ### Void Tear
