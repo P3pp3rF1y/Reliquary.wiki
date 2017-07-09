@@ -39,7 +39,7 @@ Gold nugget|Strength, Haste
 Carrot|Night vision(0:45), Health Boost(0:45)     
 Potato|Health Boost(0:45), Saturation     
 Fish|Saturation, Water breathing(0:15)    
-###Tier two
+### Tier two
 Ingredient|Effects
 ---|---
 Spider eye| Night vision(1:00), Poison(0:30)     
@@ -62,7 +62,7 @@ Poisonous potato| Poison(0:30), Wither(0:15)
 nether quartz|Instant Damage, Strength(1:00)     
 Zombie heart| Nausea(0:30), Hunger(0:30), Wither(0:15)    
 Squid beak| Hunger(0:30), Water breathing(0:30)     
-###Tier three
+### Tier three
 Ingredient|Effects
 ---|---
 Pumpkin pie|Invisibility(0:15), Fire Resistance(0:15), Speed(0:45), Haste(0:45), Absorbtion(0:45), Regeneration 
@@ -81,7 +81,7 @@ Spider Fangs|Poison(0:45), Weakness(0:45)
 Slime pearl|Resistance(1:15), Absorbtion(1:15)     
 Kraken shell fragment|Absorbtion(1:15), Water breathing(1:15)     
 Bat wing|Jump Boost(1:15), Weakness(0:45)     
-###Tier four
+### Tier four
 Ingredient|Effects
 ---|---
 Diamond|Resistance(1:30, +1), Absorbtion(1:30, +1), Fire Resistance(1:30)    
