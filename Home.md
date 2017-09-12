@@ -9,7 +9,7 @@ There is a load of items in this mod currently divided into two pages.
 [Other items](Other items) page has information on items like Witherless rose, Shears of Winter, Nian Zhus, Twilight Cloak and more.  
 
 **Mob drops and ingredients**  
-[Mob drops / ingredients] (Mob drops and crafting ingredients) page explains where to get the different mob drops.  
+[Mob drops / ingredients](Mob drops and crafting ingredients) page explains where to get the different mob drops.  
 
 **Tome of Alkahestry**  
 [Tome of Alkahestry](Tome of Alkahestry) page has information on charging the tome, duplicating items and the default duplication recipes.    
