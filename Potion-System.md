@@ -46,7 +46,7 @@ Spider eye| Night vision(1:00), Poison(0:30)
 Blaze powder| Strength(1:00), Instant Damage     
 Iron ingot| Resistance(1:00), Slowness(0:30)     
 String| Slowness(0:30), Mining fatigue(0:30)     
-Break| Health Boost(1:00), Saturation     
+Bread| Health Boost(1:00), Saturation     
 Cooked porkchop| Mining fatigue(0:30), Saturation     
 Slime ball| Resistance(1:00), Fire Resistance(0:30)     
 Cooked fish| Saturation, Water breathing(0:30)     
@@ -59,7 +59,7 @@ Steak| Resistance(1:00), Saturation
 Cooked chicken| Jump Boost(1:00), Saturation     
 Baked potato| Saturation, Regeneration(00:15)     
 Poisonous potato| Poison(0:30), Wither(0:15)     
-nether quartz|Instant Damage, Strength(1:00)     
+Nether quartz|Instant Damage, Strength(1:00)     
 Zombie heart| Nausea(0:30), Hunger(0:30), Wither(0:15)    
 Squid beak| Hunger(0:30), Water breathing(0:30)     
 ### Tier three
